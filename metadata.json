@@ -1,0 +1,7 @@
+{
+  "name": "Jawed Habib Hair and Beauty Salon, JB Nagar",
+  "description": "Premium hair and beauty salon in JB Nagar, Andheri East, Mumbai. Professional hair styling, beauty treatments, and grooming services.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
